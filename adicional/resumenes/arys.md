@@ -185,9 +185,11 @@ $$P_{power} = C \cdot V^{2} \cdot F$$
     Que el *word* de memoria sea de 8 *bit*s implica que cada memoria contiene 8 bits.
 
     Tamaño del bloque máximo de memoria direccionable:
+    
     $$2^{32}direcciones \cdot 8\frac{bit}{dirección} \cdot 1\frac{byte}{8 \space bit} \approx 4GB$$
 
     Comparativa:
+
     $$\frac{2^{32}byte}{2^{64}byte} \approx 0.00000002328\%$$
 
 2. **Disponemos de un procesador que necesita 26 ciclos de reloj para realizar una operación de movimiento de un dato entre memorias. Su frecuencia de trabajo es 20MHz.**
@@ -195,9 +197,11 @@ $$P_{power} = C \cdot V^{2} \cdot F$$
     - **Compararlo porcentualmente con el tiempo que tardaría en mover el dato si el procesador funcionara a 1GHz.**
 
     Tiempo por dato:
+
     $$1\frac{s}{20 \cdot 10^6 \space ciclos} \cdot 26\frac{ciclo}{dato} = 1.3s \cdot 10^{-6} / dato = 1.3 \mu s / dato$$
 
     Comparativa:
+
     $$\frac{1.3 \mu s}{1\frac{s}{10^{9}ciclos} \cdot 26\frac{ciclo}{dato}} = 3.38 \cdot 10^{-12} \%$$
 
     > Probablemente se pensó para que la comparativa porcentual fuese de 1GHz respecto a 20MHz de forma que da 5000%.
