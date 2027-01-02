@@ -9,7 +9,7 @@ El siguiente contenido corresponde a un **apoyo** educativo para cualquier inter
 \
 La distribución del documento queda reservada al permiso explícito de su autor. Si necesitase información de contacto puede [enviar un correo](mailto:velskopezz@gmail.com).
 
-De acuerdo con los temas 1 y 3, es posible enocntrar información mejor organizada en el documento [*Threads&Streams*](../adicional/Threads&Streams.md), en los documentos adicionales.
+De acuerdo con los temas 1 y 3, es posible encontrar información mejor organizada en el documento [*Threads&Streams*](../adicional/Threads&Streams.md), en los documentos adicionales.
 
 # TEMA 1: Entrada/Salida en Java
 

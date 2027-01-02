@@ -13,6 +13,8 @@ La distribución del documento queda reservada al permiso explícito de su autor
 
 # TEMA 2: Introducción a POA
 
+> AVISO: El siguiente resumen está sin completar.
+
 ## Objetivos de la Programación Orientada a Aspectos
 
 El mayor ejemplo es el tratamiento de errores. Al hacer código en Java muchas veces ocurre lo siguiente:
